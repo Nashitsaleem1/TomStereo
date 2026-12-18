@@ -1,7 +1,5 @@
 # TomStereo: stereo time-lapse images of greenhouse tomato plants
 
-DRAFT README (built by `build_release.py`; fill the items marked TODO before the deposit is published).
-
 ## Citation
 Nashit, N., Arslan, N., Özden Çiftçi, Y., Gül Şeker, M., Moetesum, M., Muslim, A. & Akgül, Y. S. TomStereo: stereo time-lapse
 images of greenhouse tomato plants. Zenodo (2026). https://doi.org/10.5281/zenodo.25363455
