@@ -3,7 +3,7 @@
 Code for the greenhouse tomato stereo time-lapse dataset **TomStereo**: it builds the release tables, the stereo
 calibration of every camera period, the machine-generated model outputs and the figures of the data paper.
 
-- Dataset (Zenodo, CC BY 4.0): DOI to be added
+- Dataset (Zenodo, CC BY 4.0): https://doi.org/10.5281/zenodo.25363455
 - Data paper: *Scientific Data*, in preparation
 - Labelling tool for the dataset: https://github.com/Nashitsaleem1/stereo-fruit-labeller
 

@@ -3,7 +3,9 @@
 DRAFT README (built by `build_release.py`; fill the items marked TODO before the deposit is published).
 
 ## Citation
-TODO: data descriptor citation and this deposit's DOI.
+Nashit, N., Arslan, N., Özden Çiftçi, Y., Gül Şeker, M., Moetesum, M., Muslim, A. & Akgül, Y. S. TomStereo: stereo time-lapse
+images of greenhouse tomato plants. Zenodo (2026). https://doi.org/10.5281/zenodo.25363455
+The data descriptor (*Scientific Data*) is in preparation; cite it here once published.
 
 ## Contents
 - 6,622 stereo pairs (13,244 JPEG images, 2592 x 1944 px) from three sessions in one greenhouse compartment:
@@ -90,7 +92,7 @@ CC BY 4.0 (see LICENSE). Outputs of models with non-commercial or research-only 
 Depth Pro, FoundationStereo) are not included; the code release regenerates them.
 
 ## Code
-TODO: repository URL and archived release DOI.
+https://github.com/Nashitsaleem1/TomStereo (MIT licence). Labelling tool: https://github.com/Nashitsaleem1/stereo-fruit-labeller.
 
 ## Funding
 TÜBİTAK 1071, project 124N905.
