@@ -39,7 +39,7 @@ Stage B and stage C use the tomato sizing tool and the YOLOv10s detector (`best.
 they are not in this repository yet.
 
 ## Licence
-Not yet chosen; until a licence file is added, all rights are reserved. The dataset itself is CC BY 4.0.
+MIT (see `LICENSE`). The dataset itself is CC BY 4.0. Third-party model weights keep their own licences (`MODELS.md`).
 
 ## Citation
 See `CITATION.cff`.
