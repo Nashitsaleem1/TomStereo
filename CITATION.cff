@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it and the TomStereo data paper."
+title: "TomStereo code: calibration, model outputs and figures for a greenhouse tomato stereo time-lapse dataset"
+authors:
+  - family-names: Nashit
+    given-names: Nashit
+  - family-names: Arslan
+    given-names: Nida
+  - family-names: "Özden Çiftçi"
+    given-names: Yelda
+  - family-names: "Gül Şeker"
+    given-names: Mine
+  - family-names: Moetesum
+    given-names: Momina
+  - family-names: Muslim
+    given-names: Arham
+  - family-names: "Akgül"
+    given-names: Yusuf Sinan
+repository-code: "https://github.com/Nashitsaleem1/TomStereo"
+type: software
