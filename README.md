@@ -35,8 +35,12 @@ Each script has a header that states its purpose, inputs and outputs.
 | Figures | `make_fig_release.py`, `make_fig_day.py`, `make_fig_growth.py`, `make_fig_calib.py`, `make_baseline_figs.py`, `make_fig_coverage.py`, `make_figure_candidates.py`, `apply_figure_choices.py` |
 | Shared modules | `bl_common.py`, `bl_models.py`, `fig_common.py` |
 
-Stage B and stage C use the tomato sizing tool and the YOLOv10s detector (`best.pt`) of our earlier conference work;
-they are not in this repository yet.
+## Sizing tool (`sizing_tool/`)
+`tomato_measure_auto.py` (with `stereo_measure.py`) is the tomato sizing tool of our earlier conference work: it
+detects each tomato with the YOLOv10s ripeness detector (`best.pt`), fits a circle to it and turns the stereo depth
+into a diameter in millimetres. Stage B and stage C import it unchanged (`scripts/bl_common.py`, `TOOL_DIR`, sets
+the folder; `best.pt` is expected in the same folder). It also runs on its own, with a window or in batch mode
+(see the header of `tomato_measure_auto.py`). The detector weights are listed in `MODELS.md`.
 
 ## Licence
 MIT (see `LICENSE`). The dataset itself is CC BY 4.0. Third-party model weights keep their own licences (`MODELS.md`).
